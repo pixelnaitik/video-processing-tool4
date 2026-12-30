@@ -1,0 +1,15 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+This project ("video-processing-tool") is distributed as open-source software
+under the terms of the GNU General Public License version 3 (GPL-3.0) or later.
+
+This aligns with the bundled GPL build of FFmpeg (including libx264/libx265).
+
+Summary of rights and obligations:
+  - You are free to run, study, modify, and redistribute this software.
+  - When distributing binaries, you must provide access to the complete
+    corresponding source code under GPL-3.0 and preserve all copyright and
+    license notices (see THIRD_PARTY_NOTICES.md).
+
+Full license text: https://www.gnu.org/licenses/gpl-3.0.txt

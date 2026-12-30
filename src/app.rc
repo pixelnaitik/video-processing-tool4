@@ -1,0 +1,26 @@
+#include <windows.h>
+
+1 ICON "app.ico"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     0,1,0,0
+PRODUCTVERSION  0,1,0,0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904E4"
+        BEGIN
+            VALUE "FileDescription",  "Video Processing Tool\0"
+            VALUE "FileVersion",      "0.1.0\0"
+            VALUE "InternalName",     "video-processing-tool\0"
+            VALUE "LegalCopyright",   "GPL-3.0\0"
+            VALUE "OriginalFilename", "video-processing-tool.exe\0"
+            VALUE "ProductName",      "Video Processing Tool\0"
+            VALUE "ProductVersion",   "0.1.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END

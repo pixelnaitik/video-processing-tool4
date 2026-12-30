@@ -1,0 +1,28 @@
+nob.h(Header only library for writing build recipes in C) 
+https://github.com/tsoding/nob.h
+
+DearImGui(Bloat-free Graphical User interface for C++ with minimal dependencies)
+https://github.com/ocornut/imgui
+https://github.com/ocornut/imgui/archive/refs/tags/v1.92.8.zip
+
+Cimgui(ImGui binding for C)
+https://github.com/cimgui/cimgui
+
+ffmpeg(A complete, cross-platform solution to record, convert and stream audio and video.)
+https://ffmpeg.org/
+
+
+GLFW(GLFW is an Open Source, multi-platform library for OpenGL, OpenGL ES and Vulkan development on the desktop. It provides a simple API for creating windows, contexts and surfaces, receiving input and events.)
+https://www.glfw.org/
+
+subporcess.h(Subprocess is a single header cross-platform library that allows users to launch sub-processes, interact with the stdin, stdout, and stderr of the process, and wait for them to complete)
+https://github.com/sheredom/subprocess.h
+
+https://gen.glad.sh/
+
+
+cJSON(Ultralightweight JSON parser in ANSI C )
+https://github.com/DaveGamble/cJSON
+
+Miniaudio(Audio)
+https://raw.githubusercontent.com/mackron/miniaudio/refs/heads/master/miniaudio.h

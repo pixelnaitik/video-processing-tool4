@@ -1,3 +1,6 @@
+> **Video Processing Tool**
+> A C based video application with playback, conversion, repair and editing features. See the build instructions and project architecture below.
+
 <div align="center">
   <img src="doc/logo.png" alt="Video Processing Tool Logo" width="128" height="128" />
   <h1>Video Processing Tool</h1>
